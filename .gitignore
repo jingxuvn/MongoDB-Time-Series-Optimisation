@@ -1,0 +1,17 @@
+# Python development and cache files
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+.pytest_cache/
+.vscode/
+
+# Generated datasets and local database storage
+/data/
+/dbpath/
+
+# Operating system files
+.DS_Store
+Thumbs.db
