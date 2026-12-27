@@ -1,0 +1,18 @@
+quantity,value
+"A Q2 latency growth, 10K to 1M (times)",121.12982965476715
+A2 extra insert time per record at 1M (microseconds),4.006568700867928
+Q2 time saved by A2 at 1M (ms),1303.545940015465
+Inserted records whose extra cost equals one Q2 saving,325352.1996847534
+B vs A2 storage reduction at 1M (%),92.21485411140584
+B vs A2 throughput ratio at 1M,2.3439587839212814
+"Validation: 120 vs 60 min throughput gain, all runs (%)",15.775918656247324
+Validation: same gain without run 1 (%),11.522870490482195
+"Same 60 min design, extended / validation throughput",1.1469702163192748
+"Same 240 min design, extended / validation storage",1.3107274969173859
+"120 min score with extended-run reference throughput, read_priority",0.984309470743383
+"120 min score with extended-run reference throughput, balanced",0.9528137760959519
+"120 min score with extended-run reference throughput, ingestion_priority",0.9499883106980931
+Latency weight where 120 min reaches cost 1.0,0.806
+Latency weight where 240 min reaches cost 1.0,0.45
+"B, Q4 at 1M: correlation of latency and records returned",0.8821802415045523
+Q4 at 1M: windows of 20 returning fewer than 10 records,7.0

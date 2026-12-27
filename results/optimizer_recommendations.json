@@ -1,0 +1,47 @@
+{
+    "read_priority": {
+        "selected_candidate": "opt_120m_base_100000",
+        "score": 0.9931994237724066,
+        "metric_weights": [
+            0.75,
+            0.15,
+            0.1
+        ],
+        "query_weights": [
+            0.4,
+            0.35,
+            0.15,
+            0.1
+        ]
+    },
+    "balanced": {
+        "selected_candidate": "opt_120m_base_100000",
+        "score": 0.9665994606565285,
+        "metric_weights": [
+            0.45,
+            0.3,
+            0.25
+        ],
+        "query_weights": [
+            0.25,
+            0.25,
+            0.25,
+            0.25
+        ]
+    },
+    "ingestion_priority": {
+        "selected_candidate": "opt_240m_base_100000",
+        "score": 0.9604025024722639,
+        "metric_weights": [
+            0.2,
+            0.25,
+            0.55
+        ],
+        "query_weights": [
+            0.25,
+            0.25,
+            0.25,
+            0.25
+        ]
+    }
+}
